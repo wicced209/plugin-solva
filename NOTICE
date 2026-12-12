@@ -1,0 +1,12 @@
+plugin-solva
+Copyright 2026 Jesse Armando Martinez Junior
+
+Licensed under the MIT License (see LICENSE). The MIT License grants no
+trademark rights: SOLVA, Jesse AI, and CRSMCPAI names and marks are
+reserved. Forks must not present as official.
+
+Scope exclusion: this repository is a client plugin only. It contains no
+CRSMCPAI Alpha core source, no Jesse AI source, no ledger, no keys, no
+owner machinery, and no private corpus, and none of those are licensed
+here. The SOLVA Agent API itself is a hosted service; using it is
+governed by its published terms.

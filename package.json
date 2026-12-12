@@ -1,0 +1,52 @@
+{
+  "name": "plugin-solva",
+  "version": "0.1.0",
+  "description": "ElizaOS actions for the SOLVA Agent API: seal/verify immutable records, grounded consults, token diligence. Paid x402 services, USDC on Base, pay-per-call, no account. Newly listed, zero settled payments.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "images",
+    "README.md",
+    "LICENSE",
+    "NOTICE",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm test",
+    "test": "npm run build && node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "elizaos",
+    "elizaos-plugins",
+    "x402",
+    "solva"
+  ],
+  "author": "Jesse Armando Martinez Junior (wicced209)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "agentConfig": {
+    "pluginParameters": {
+      "SOLVA_X402_PAYMENT_HEADER": {
+        "description": "Optional x402 payment proof obtained by the operator's own x402 client. The plugin holds no wallet and spends nothing itself; without it, paid calls return the HTTP 402 challenge.",
+        "required": false,
+        "sensitive": true,
+        "type": "string"
+      }
+    },
+    "pluginType": "elizaos:plugin:1.0.0"
+  }
+}

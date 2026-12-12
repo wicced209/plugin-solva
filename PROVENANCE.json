@@ -1,0 +1,75 @@
+{
+  "repo": "plugin-solva",
+  "generated": "2026-12-11",
+  "license": "MIT",
+  "scope": "ElizaOS client plugin only; no CRSMCPAI/Jesse AI core, ledger, keys, owner machinery, or private corpus",
+  "npm_publish": "pending - not published",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 38,
+      "sha3_512": "0893ee4a91e7a8aa81652203b95e88cec14ad46c0933e9bfd3fa3b27a8322d90597142b66beddcae1164d685412e7135c73d12059278d71bd802f8e49cce96b1"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1086,
+      "sha3_512": "917461065ef784d223df49c487611f938d937ee0e89f80423eefd4849caae7a7e05174614921e75f66419287231866d02b063d1dafc7ee997a42c05ea22671ef"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 560,
+      "sha3_512": "993ba2588a6454c5dce8b500a25feda11c00325c6b767b835f566329a75af698cff9fa2fdc7ad2129a9dd24369b0ce43c4582c874b03fc7598fbe3890fb47dc8"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2947,
+      "sha3_512": "4d524dba6712f9dacd5489c50fe61d75b947b242aafef5d4222547be80f83d47368f4a14a06362979515368d6d70e05f1aa814762bff3e25389dd6151698a950"
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 775,
+      "sha3_512": "0e57b84ec87041271b12585b99d8990193d948f25a408eeba61a9d63319118bbac3e86463cd4f82351e71e7c33317c7fc66cd77375b5cba00b725b3bc2e6c883"
+    },
+    {
+      "path": "images/banner.jpg",
+      "bytes": 13646,
+      "sha3_512": "8f8f3179b84f2520420860f8942fb09344249fe200c50269569437156bc66fffa012d482361db64b84ce6304a99739a1ebe2d94bf243bc12bacd683617eb869b"
+    },
+    {
+      "path": "images/logo.jpg",
+      "bytes": 3345,
+      "sha3_512": "618480f1f7ec845310b1117974a98d1ff081c569e50c1f869f07974e6c855800baa3855a958dd710d88cc236740fabf8076fdd53af3c49d5b8f80f0d79c0a5ed"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 947,
+      "sha3_512": "d56cba6e725ac48ad6e7a9de80d26ccf99574d2a9dafbf280b859f1934e745cb9e5ae09aacf4db36c2d797a16e267f787dbd4c2376f02bbdcd1b33dda48ac8ec"
+    },
+    {
+      "path": "package.json",
+      "bytes": 1383,
+      "sha3_512": "bae21465ec7c6cb9c6e2265fdd9c4a808d0728b9ca50dd75b034cf80b31b9b06b668a54375e245808c9dc2558ac3e7e1283b99a06874f8c8b25b78cf8592bbac"
+    },
+    {
+      "path": "src/client.ts",
+      "bytes": 2263,
+      "sha3_512": "5c942d326d06d891ae60d8fbbeb3821edc509c54c7c3fd1d7f85df706b8de3d52d0cc64c4b2de9b9ef0b17c7f084398a1433a0af71cb9042badfb56737468ee4"
+    },
+    {
+      "path": "src/index.ts",
+      "bytes": 2446,
+      "sha3_512": "059472670491e9e9d1524a453cfb147ac8e93a64b18565689011f3f2b38a8c38d2ef850a591979855d69f5b978c26248162f28d00fd4c630c59c77597d4fdec1"
+    },
+    {
+      "path": "test/plugin.test.mjs",
+      "bytes": 2807,
+      "sha3_512": "1879c99886a2e88891f4060e63477e4658595cbd0fea33349edfbd2a55c7d988af307cd78b94c72e0ac95a1e34889b17b64ee936fad35837b49233c834fcba39"
+    },
+    {
+      "path": "tsconfig.json",
+      "bytes": 157,
+      "sha3_512": "75daf9a438fb45caaafb0f43b8090ea376e34ad8f90d506a187fa63a80802b71e061ed404c097cadacd2ecfd1068e3f665ee8dcd608093750e8ef1069e99a842"
+    }
+  ],
+  "manifest_sha3_512": "a17b0a4995ed461e9a83738f244e3544db052a9b2cfc597369268b4f5256ebea68dc2c92f43618eaf27d1a119ff4a45e5ddcd12edcdea56ed50539fa6abf0c0f"
+}
